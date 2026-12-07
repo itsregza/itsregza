@@ -36,7 +36,7 @@ Check for available user handles on Instagram.
 
 ### AWS WAF Solver
 
-Uses Gemini + JS VM to solve AWS WAF challenges. Avg 1s solve time.
+Solve amazon waf checkbox challenges. <1s solve time
 
 [![Repo](https://img.shields.io/badge/Repo-GitHub-181717?style=for-the-badge&logo=github)](https://github.com/itsregza/aws-waf-solver)
 
