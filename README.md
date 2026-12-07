@@ -1,13 +1,6 @@
 
 <h1 align="center">UK based developer building software, automation tools and other projects with Python. </h1>
 
-<p align="center">
-  <a href="https://dynamitebot.com/"><img src="https://img.shields.io/badge/Dynamite_AIO-Visit_Website-7C3AED?style=for-the-badge" /></a>
-  <a href="https://pingster.org/"><img src="https://img.shields.io/badge/Pingster-Visit_Website-2563EB?style=for-the-badge" /></a>
-  <a href="https://fieldatlas.co.uk/"><img src="https://img.shields.io/badge/Field_Atlas-Visit_Website-16A34A?style=for-the-badge" /></a>
-  <a href="https://whop.com/frontlinebot/"><img src="https://img.shields.io/badge/Frontline-Visit_Website-181717?style=for-the-badge" /></a>
-</p>
-
 ## Opensource Projects
 
 <table>
